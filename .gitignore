@@ -1,0 +1,8 @@
+# Local-only files — not part of the deployed website
+images/options/
+hero-options.html
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
